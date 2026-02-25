@@ -1,4 +1,3 @@
-// src/pages/Features.jsx
 import React from 'react';
 
 const CORE_SERVICES = [
@@ -14,9 +13,9 @@ export default function Features({ setPage }) {
   return (
     <div className="flex flex-col min-h-screen bg-white">
       
-      {/* --- HERO SECTION (Modern Dark) --- */}
+     
       <section className="relative pt-20 pb-24 px-6 overflow-hidden bg-linear-to-br from-slate-950 via-slate-900 to-blue-950 text-center">
-        {/* Decorative Glow */}
+        
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_center,var(--tw-gradient-from)_0%,transparent_65%)] from-blue-500/10 to-transparent pointer-events-none" />
         
         <div className="max-w-4xl mx-auto relative z-10">
@@ -39,7 +38,7 @@ export default function Features({ setPage }) {
         </div>
       </section>
 
-      {/* --- CORE SERVICES GRID --- */}
+     
       <section className="py-24 px-6 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
@@ -63,7 +62,7 @@ export default function Features({ setPage }) {
         </div>
       </section>
 
-      {/* --- HOW IT WORKS (Timeline Style) --- */}
+   
       <section className="py-24 px-6 bg-slate-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
@@ -72,7 +71,7 @@ export default function Features({ setPage }) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
-            {/* Horizontal Line for Desktop */}
+           
             <div className="hidden md:block absolute top-12 left-1/4 right-1/4 h-0.5 bg-slate-200 z-0" />
             
             {[
@@ -93,7 +92,7 @@ export default function Features({ setPage }) {
         </div>
       </section>
 
-      {/* --- COVERAGE AREA (Visual Split) --- */}
+     
       <section className="py-24 px-6 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
           <div className="order-2 lg:order-1">
@@ -141,7 +140,7 @@ export default function Features({ setPage }) {
         </div>
       </section>
 
-      {/* --- FINAL CALL TO ACTION --- */}
+      
       <section className="px-6 py-20 bg-slate-900 text-center">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-black text-white mb-6">Ready to Experience Better Healthcare?</h2>

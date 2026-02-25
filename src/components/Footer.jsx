@@ -1,4 +1,3 @@
-// src/components/Footer.jsx
 import React from 'react';
 
 export default function Footer({ setPage }) {
@@ -48,7 +47,6 @@ export default function Footer({ setPage }) {
       
       <div className="max-w-7xl mx-auto pt-8 border-t border-slate-800 text-center text-xs">
         <p>© 2026 Astikan Health. Serving India with ❤️.</p>
-        {/* Added extra padding for mobile browser bottom bars */}
         <div className="h-4 md:hidden"></div> 
       </div>
     </footer>

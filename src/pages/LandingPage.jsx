@@ -16,9 +16,9 @@ export default function LandingPage({ setPage }) {
   return (
     <div className="flex flex-col min-h-screen w-full overflow-x-hidden bg-white selection:bg-blue-100">
 
-      {/* --- HERO SECTION --- */}
+      
       <section className="relative pt-12 pb-20 md:pt-20 md:pb-32 px-6 overflow-hidden bg-slate-50">
-        {/* Animated Background Orbs */}
+      
         <div className="absolute -top-24 -right-24 w-64 h-64 md:w-96 md:h-96 bg-blue-200/50 rounded-full blur-3xl animate-pulse" />
         <div className="absolute -bottom-24 -left-24 w-64 h-64 md:w-96 md:h-96 bg-emerald-100/50 rounded-full blur-3xl animate-pulse delay-1000" />
 
@@ -35,7 +35,7 @@ export default function LandingPage({ setPage }) {
                 <span className="relative z-10 text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-emerald-500">
                   Affordable,
                 </span>
-                {/* This creates a clean underline instead of a messy box */}
+                
                 <div className="absolute bottom-2 left-0 w-full h-3 bg-blue-100 -z-10 rounded-full opacity-50"></div>
               </span>
               <br className="hidden md:block" /> Accessible & Effortless
@@ -70,7 +70,7 @@ export default function LandingPage({ setPage }) {
             </div>
           </div>
 
-          {/* Feature Card Sidebar (Visual Replacement for Hero Card) */}
+        
           <div className="bg-slate-900 p-6 md:p-8 rounded-[2.5rem] shadow-2xl border-4 border-slate-800 transform rotate-1 md:rotate-2 hover:rotate-0 transition-transform duration-500">
             <p className="text-blue-400 text-xs font-black tracking-[0.2em] uppercase mb-6">Live Services</p>
             <div className="space-y-4">
@@ -97,7 +97,7 @@ export default function LandingPage({ setPage }) {
         </div>
       </section>
 
-      {/* --- TRUST BAR --- */}
+    
       <div className="bg-white border-y border-slate-100 py-6 overflow-x-auto no-scrollbar">
         <div className="max-w-7xl mx-auto flex justify-between gap-8 px-6 min-w-max">
           {[["🔒", "HIPAA Compliant"], ["✅", "500+ Verified Doctors"], ["⚡", "Same-Day Results"], ["📍", "6 Cities Covered"], ["🕐", "24/7 Available"]].map(([icon, label]) => (
@@ -109,7 +109,7 @@ export default function LandingPage({ setPage }) {
         </div>
       </div>
 
-      {/* --- TESTIMONIALS (Dark Section) --- */}
+      
       <section className="bg-slate-900 py-24 px-6 relative overflow-hidden">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center mb-16">
@@ -134,7 +134,7 @@ export default function LandingPage({ setPage }) {
         </div>
       </section>
 
-      {/* --- FINAL CTA --- */}
+      
       <section className="px-6 py-20 bg-white">
         <div className="max-w-5xl mx-auto bg-linear-to-br from-blue-600 to-blue-800 rounded-[3rem] p-10 md:p-20 text-center relative overflow-hidden shadow-2xl shadow-blue-200">
           <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-20 -mt-20 blur-2xl" />

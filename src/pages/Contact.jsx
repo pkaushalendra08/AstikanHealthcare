@@ -1,4 +1,3 @@
-// src/pages/Contact.jsx
 import React, { useState } from 'react';
 
 export default function Contact({ setPage }) {
@@ -11,7 +10,7 @@ export default function Contact({ setPage }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     setLoading(true);
-    // Simulate API call
+
     setTimeout(() => {
       setLoading(false);
       setSubmitted(true);
@@ -20,7 +19,7 @@ export default function Contact({ setPage }) {
 
   return (
     <div className="flex flex-col min-h-screen bg-white">
-      {/* --- HERO HEADER --- */}
+      
       <section className="bg-linear-to-br from-slate-950 via-slate-900 to-blue-900 pt-20 pb-32 px-6 text-center">
         <div className="max-w-4xl mx-auto">
           <p className="text-blue-400 font-black tracking-widest uppercase text-xs mb-4">Get in Touch</p>
@@ -31,12 +30,12 @@ export default function Contact({ setPage }) {
         </div>
       </section>
 
-      {/* --- MAIN CONTACT GRID --- */}
+     
       <section className="px-6 -mt-16 pb-24">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
 
-          {/* LEFT SIDE: INFO & TRUST PILLARS */}
-          <div className="lg:pr-12 px-1"> {/* Added minor horizontal padding for mobile breathing room */}
+          
+          <div className="lg:pr-12 px-1"> 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-400 mb-6 leading-tight tracking-tight">
               Let's Talk About <br className="sm:hidden" /> Your Health
             </h2>
@@ -64,7 +63,7 @@ export default function Contact({ setPage }) {
               ))}
             </div>
 
-            {/* PROMO BOX */}
+            
             <div className="bg-emerald-50 border border-emerald-100 p-6 rounded-4xl flex gap-4 items-start shadow-sm">
               <span className="text-2xl animate-pulse">⚡</span>
               <div>
@@ -76,7 +75,7 @@ export default function Contact({ setPage }) {
             </div>
           </div>
 
-          {/* RIGHT SIDE: INTERACTIVE FORM CARD */}
+          
           <div className="bg-white p-8 md:p-10 rounded-[2.5rem] shadow-2xl shadow-blue-100 border border-slate-100 relative overflow-hidden">
             {submitted ? (
               <div className="text-center py-10 animate-in fade-in zoom-in duration-500">
@@ -151,7 +150,7 @@ export default function Contact({ setPage }) {
         </div>
       </section>
 
-      {/* --- SERVICE NETWORK (Horizontal Scrolling Ticker on Mobile) --- */}
+      
       <section className="bg-slate-50 py-16 px-6">
         <div className="max-w-7xl mx-auto text-center">
           <h3 className="text-xl font-black text-slate-900 mb-2 tracking-tight">Our Service Network</h3>

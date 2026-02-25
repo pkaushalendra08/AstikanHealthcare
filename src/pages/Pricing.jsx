@@ -1,4 +1,3 @@
-// src/pages/Pricing.jsx
 import React, { useState } from 'react';
 
 const PLANS = [
@@ -38,7 +37,7 @@ export default function Pricing({ setPage }) {
 
   return (
     <div className="flex flex-col min-h-screen bg-white">
-      {/* --- HERO SECTION --- */}
+      
       <section className="pt-20 pb-32 px-6 bg-linear-to-br from-slate-950 via-slate-900 to-blue-900 text-center text-white">
         <div className="max-w-4xl mx-auto">
           <p className="text-blue-400 font-black tracking-widest uppercase text-xs mb-4">Pricing Plans</p>
@@ -49,7 +48,7 @@ export default function Pricing({ setPage }) {
             No hidden charges. Pick the plan that fits your family's healthcare needs.
           </p>
 
-          {/* TOGGLE */}
+         
           <div className="inline-flex p-1.5 bg-slate-800/50 backdrop-blur-md rounded-full border border-slate-700">
             <button 
               onClick={() => setAnnual(false)}
@@ -67,7 +66,7 @@ export default function Pricing({ setPage }) {
         </div>
       </section>
 
-      {/* --- PRICING CARDS --- */}
+    
       <section className="px-6 -mt-16 pb-24">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {PLANS.map((plan) => (
@@ -122,7 +121,7 @@ export default function Pricing({ setPage }) {
         </div>
       </section>
 
-      {/* --- FAQ SECTION --- */}
+      
       <section className="py-24 px-6 bg-slate-50">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">

@@ -1,4 +1,3 @@
-// src/components/Navbar.jsx
 import React, { useState } from 'react';
 
 export default function Navbar({ setPage, currentPage }) {
@@ -19,7 +18,7 @@ export default function Navbar({ setPage, currentPage }) {
   return (
     <nav className="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-slate-100">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        {/* Logo */}
+        
         <div 
           className="flex items-center gap-2 cursor-pointer group" 
           onClick={() => setPage('home')}
@@ -32,7 +31,7 @@ export default function Navbar({ setPage, currentPage }) {
           </span>
         </div>
 
-        {/* Desktop Links */}
+       
         <div className="hidden md:flex gap-8 text-sm font-bold text-slate-500 ">
           {navLinks.map(link => (
             <button
@@ -47,7 +46,7 @@ export default function Navbar({ setPage, currentPage }) {
           ))}
         </div>
 
-        {/* Desktop CTA */}
+        
         <button 
           onClick={() => setPage('dashboard')}
           className="hidden md:block bg-slate-900 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-blue-600 hover:shadow-lg transition-all active:scale-95"
@@ -55,13 +54,13 @@ export default function Navbar({ setPage, currentPage }) {
           Dashboard
         </button>
 
-        {/* Mobile Hamburger Icon */}
+       
         <button className="md:hidden text-slate-800 text-2xl" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? '✕' : '☰'}
         </button>
       </div>
 
-      {/* Mobile Menu Dropdown */}
+
       {isOpen && (
         <div className="md:hidden bg-white border-b border-slate-100 p-6 flex flex-col gap-4 animate-in fade-in slide-in-from-top-4">
           {navLinks.map(link => (

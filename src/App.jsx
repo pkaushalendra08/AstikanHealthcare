@@ -1,4 +1,3 @@
-// src/App.jsx
 import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -11,7 +10,7 @@ import Contact from './pages/Contact';
 export default function App() {
   const [currentPage, setCurrentPage] = useState('home');
 
-  // Smooth scroll to top on page change
+
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [currentPage]);
@@ -28,19 +27,19 @@ export default function App() {
   };
 
   return (
-    /* min-h-svh (Small Viewport Height) is the modern fix for mobile address bars */
+   
     <div className="flex flex-col min-h-svh bg-white selection:bg-blue-100 selection:text-blue-900 overflow-x-hidden">
       
       <Navbar setPage={setCurrentPage} currentPage={currentPage} />
 
-      {/* Main grows to fill space, pushing footer down */}
+      
       <main className="grow w-full relative">
         {renderContent()}
       </main>
 
       <Footer setPage={setCurrentPage} />
 
-      {/* Mobile-Only Quick Action - strictly hidden on Desktop */}
+   
       <div className="md:hidden fixed bottom-6 right-6 z-40">
         <button 
           onClick={() => setCurrentPage('contact')}

@@ -1,7 +1,6 @@
-// src/pages/Dashboard.jsx
 import React, { useState } from 'react';
 
-// --- SHARED UI COMPONENTS ---
+
 const StatusPill = ({ status }) => {
   const map = {
     "Delivered": "bg-emerald-100 text-emerald-600", "Confirmed": "bg-emerald-100 text-emerald-600",
@@ -31,7 +30,7 @@ const DashCard = ({ title, action, onAction, children }) => (
   </div>
 );
 
-// --- SUB-VIEW COMPONENTS ---
+
 
 const ViewOverview = ({ setActive }) => (
   <div className="space-y-8 animate-in fade-in duration-500">
@@ -268,7 +267,7 @@ const ViewSettings = () => (
   </div>
 );
 
-// --- MAIN DASHBOARD EXPORT ---
+
 export default function Dashboard() {
   const [activeItem, setActiveItem] = useState("dashboard");
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -299,12 +298,12 @@ export default function Dashboard() {
   return (
     <div className="flex flex-col lg:flex-row min-h-svh bg-slate-50 relative overflow-x-hidden">
 
-      {/* MOBILE TRIGGER */}
+      
       <div className="lg:hidden flex items-center justify-between p-5 bg-white border-b border-slate-100 sticky top-0 z-50">
         <button onClick={() => setIsSidebarOpen(true)} className="text-2xl p-2 bg-slate-50 rounded-xl cursor-pointer">☰</button>
       </div>
 
-      {/* PERSISTENT SIDEBAR */}
+      
       <aside className={`fixed inset-0 lg:relative lg:translate-x-0 transform ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full'} transition-transform duration-500 z-100 w-72 bg-slate-950 text-slate-400 p-8 flex flex-col h-full lg:sticky lg:top-0`}>
         <div className="flex justify-between items-center mb-10">
           <button onClick={() => setIsSidebarOpen(false)} className="lg:hidden text-white text-2xl p-2 cursor-pointer">✕</button>
@@ -329,10 +328,10 @@ export default function Dashboard() {
         </div>
       </aside>
 
-      {/* CONTENT ENGINE */}
+     
       <main className="grow p-5 md:p-10 lg:p-14 max-w-7xl mx-auto w-full relative z-10">
 
-        {/* DYNAMIC HEADER */}
+        
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-12">
           <div>
             <h1 className="text-3xl lg:text-4xl font-black text-slate-900 leading-[1.1] tracking-tight capitalize mb-2">
@@ -342,19 +341,19 @@ export default function Dashboard() {
           </div>
 
           <div className="flex items-center gap-4 w-full md:w-auto">
-            {/* Notification Bell */}
+           
             <div className="w-12 h-12 shrink-0 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-slate-100 cursor-pointer hover:bg-slate-50 transition-colors">
               🔔
             </div>
 
-            {/* FULL NAME PROFILE SECTION - Optimized for Mobile */}
+            
             <div className="flex items-center gap-3 bg-white p-2 pr-5 rounded-2xl border border-slate-100 shadow-sm cursor-pointer hover:border-blue-200 transition-all group min-w-0 flex-1 md:flex-none">
-              {/* Profile Icon */}
+              
               <div className="w-9 h-9 shrink-0 bg-blue-600 rounded-xl flex items-center justify-center text-white font-black text-xs group-hover:rotate-6 transition-transform">
                 RV
               </div>
 
-              {/* Full Name - No longer hidden on mobile */}
+              
               <div className="flex flex-col min-w-0">
                 <p className="text-xl font-black text-slate-900 leading-none mb-1 truncate">
                   Rahul Verma
@@ -365,13 +364,13 @@ export default function Dashboard() {
           </div>
         </div>
 
-        {/* VIEW RENDERER */}
+        
         <div className="min-h-[50vh]">
           {renderActiveView()}
         </div>
       </main>
 
-      {/* MOBILE OVERLAY BLUR */}
+     
       {isSidebarOpen && (
         <div
           onClick={() => setIsSidebarOpen(false)}
